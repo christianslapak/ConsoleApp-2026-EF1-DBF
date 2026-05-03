@@ -5,7 +5,7 @@ using System.Text;
 
 namespace ConsoleApp_2026_EF1_DBF
 {
-    internal class EscualaDBContext:DbContext
+    internal class EscuelaDBContext:DbContext
     {
         public DbSet<Alumno> Alumnos { get; set; }
         public DbSet<Curso> Cursos { get; set; }

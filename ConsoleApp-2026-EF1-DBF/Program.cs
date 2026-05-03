@@ -2,12 +2,12 @@
 
 Console.WriteLine("Entity Framework - Code First");
 
-var context = new EscualaDBContext();
+var context = new EscuelaDBContext();
 
 context.Alumnos.Add(new Alumno()
 {
-    Nombre = "Reynaldo",
-    Apellido = "sietecase"
+    Nombre = "Miriam",
+    Apellido = "Myszne"
 });
 
 context.SaveChanges();
